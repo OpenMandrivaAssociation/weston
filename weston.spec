@@ -9,7 +9,7 @@
 Summary:	The Weston Wayland Compositor
 Name:		weston
 Version:	16.0.2
-Release:	2
+Release:	3
 License:	MIT
 Group:		Graphics
 Url:		https://wayland.freedesktop.org/
